@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page Interactiva</title>
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Bienvenido a Mi Landing Page</h1>
+        <p>
+          Una página interactiva para que aprendas desarrollo web con HTML, CSS
+          y JavaScript
+        </p>
+      </header>
+
+      <section class="info">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy un entusiasta del desarrollo web y actualmente estoy aprendiendo
+          tecnologías como HTML, CSS y JavaScript.
+        </p>
+      </section>
+
+      <section class="cta">
+        <button id="mostrarMensajeBtn">Haz clic para ver un mensaje</button>
+        <p id="mensaje" class="mensaje">
+          ¡Felicidades, has hecho clic en el botón!
+        </p>
+      </section>
+
+      <section class="habilidades">
+        <h3>Mis habilidades:</h3>
+        <ul id="habilidadesLista">
+          <!-- Se agregarán dinámicamente -->
+        </ul>
+        <button id="agregarHabilidadBtn">Agregar habilidad</button>
+      </section>
+
+      <section class="color-picker">
+        <h3>Elige el color de fondo</h3>
+        <input type="color" id="colorPicker" />
+      </section>
+
+      <footer>
+        <p>Gracias por visitar mi página</p>
+      </footer>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
